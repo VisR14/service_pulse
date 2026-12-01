@@ -2,16 +2,36 @@
 
 A compact operations dashboard for 30 days of usage across eight services. It has a FastAPI API and a React dashboard with service, date, and text filters, reliability and spend metrics, a daily error-rate chart, an automatic service insight, and CSV export.
 
-## Run it
+## Setup and run
 
-Requires Python 3.10 or newer and Node.js 20.19+ (or 22.12+). Install dependencies once:
+Requires Python 3.10 or newer and Node.js 20.19+ (or 22.12+). Clone the repository and enter its folder:
 
 ```sh
+git clone https://github.com/VisR14/service_pulse.git
+cd service-pulse
+```
+
+Create and activate a Python virtual environment, then install the backend requirements and frontend packages.
+
+**Windows PowerShell**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 npm install
 ```
 
-Start the API and React dev server together with one command:
+**macOS / Linux**
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm install
+```
+
+Start the API and React dev server together:
 
 ```sh
 npm run dev
